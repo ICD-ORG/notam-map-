@@ -76,7 +76,29 @@ def fetch_detail(fields0, num, _retry=True):
     txt = re.sub(r'[ \t]+\n', '\n', txt)
     return txt.strip()
 
+def from_raw(path='notam-raw.json'):
+    """(16.12.2026) מקור חלופי: notam-raw.json שנשלח מאפליקציית הצוות (עובד פתח את דף הנוטמים של רש"ת ולחץ "שלח לאפליקציה").
+    מחזיר את אותם מבנים שהמשיכה מהאתר מחזירה; fetch_detail מוחלף בקריאה מהקובץ."""
+    with open(path, encoding='utf-8') as f:
+        d = json.load(f)
+    raw = {it['id']: it['raw'] for it in d.get('items', []) if it.get('id') and it.get('raw')}
+    if len(raw) < 5:
+        raise SystemExit('שגיאה: notam-raw.json ריק או חלקי')
+    globals()['fetch_detail'] = lambda fields0, num, _retry=True: raw.get(num)
+    locs = {it['id']: it.get('loc', '') for it in d.get('items', []) if it.get('id')}
+    return {k: k for k in raw}, dict(raw), locs, {}
+
 def main():
+    if '--from-raw' in sys.argv:
+        print('קורא נוטמים מ-notam-raw.json (נשלח מאפליקציית הצוות)...')
+        num_map, previews, locs, fields0 = from_raw()
+        uas = list(previews.keys())
+        print(f'סה"כ {len(uas)} נוטמים.')
+    else:
+        num_map, previews, locs, fields0, uas = from_site()
+    _process(num_map, previews, locs, fields0, uas)
+
+def from_site():
     print('מושך רשימת נוטמים...')
     page = http_get(LIST_URL)
     if 'NotamID' not in page:
@@ -103,6 +125,9 @@ def main():
     print(f'סה"כ {len(uas)} נוטמים. מושך פרטים מלאים לכולם...')
 
     fields0 = collect_fields(page)
+    return num_map, previews, locs, fields0, uas
+
+def _process(num_map, previews, locs, fields0, uas):
     notams = []
     for k, nid in enumerate(uas, 1):
         num = num_map.get(nid)
