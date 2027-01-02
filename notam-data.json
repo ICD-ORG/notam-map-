@@ -1,8 +1,80 @@
 {
- "fetched_at": "02/01/2027 09:42 UTC",
- "fetched_iso": "2027-01-02T09:42:03Z",
+ "fetched_at": "02/01/2027 20:48 UTC",
+ "fetched_iso": "2027-01-02T20:48:55Z",
  "count": 101,
  "notams": [
+  {
+   "id": "C0009/27",
+   "loc": "LLHZ",
+   "name": "הרצליה (LLHZ)",
+   "cat": "ad",
+   "heb": "שדה תעופה סגור לכל הטיסות, למעט אישור מוקדם טיסות מ-NOTAM OFFICE.\nבתוקף: מ-02/01/2027 17:29 UTC עד 04/01/2027 03:00 UTC",
+   "raw": "C0009/27 NOTAMN\nQ) LLLL/QFALT/IV/NBO/A /000/999/3211N03450E005\nA) LLHZ B) 2701021729 C) 2701040300\nE) AD CLSD TO ALL FLT, EXC PPR FLT FM NOTAM OFFICE.)",
+   "first_seen": "2027-01-02T20:48:55Z"
+  },
+  {
+   "id": "A0017/27",
+   "loc": "LLLL",
+   "name": "ATS נתיב J10 סגור בין NALSO-TOMAL למעט טיסות צבא…",
+   "cat": "other",
+   "heb": "ATS נתיב J10 סגור בין NALSO-TOMAL למעט טיסות צבאיות.\nבתוקף: מ-02/01/2027 17:28 UTC עד 04/01/2027 03:00 UTC",
+   "raw": "A0017/27 NOTAMN\nQ) LLLL/QANLC/I /NBO/E /040/370/3038N03511E070\nA) LLLL B) 2701021728 C) 2701040300\nE) ATS RTE J10 CLSD BTN NALSO-TOMAL EXC MIL FLT.)",
+   "first_seen": "2027-01-02T20:48:55Z"
+  },
+  {
+   "id": "A0016/27",
+   "loc": "LLER",
+   "name": "שדה תעופה סגור לכל הטיסות",
+   "cat": "ad",
+   "heb": "שדה תעופה סגור לכל הטיסות, למעט MEDEVAC טיסות או אישור מוקדם טיסות מ-שדה תעופה פעילות CENTER.\nבתוקף: מ-02/01/2027 17:27 UTC עד 04/01/2027 03:00 UTC",
+   "raw": "A0016/27 NOTAMN\nQ) LLLL/QFALT/IV/NBO/A /000/999/2944N03501E005\nA) LLER B) 2701021727 C) 2701040300\nE) AD CLSD TO ALL FLT, EXC MEDEVAC FLT OR PPR FLT FM AD OPS CENTER.)",
+   "first_seen": "2027-01-02T20:48:55Z"
+  },
+  {
+   "id": "A0015/27",
+   "loc": "LLHA",
+   "name": "חיפה (LLHA)",
+   "cat": "ad",
+   "heb": "שדה תעופה סגור לכל הטיסות למעט אישור מוקדם מ-NOTAM OFFICE או שדה תעופה ADMIN.\nבתוקף: מ-02/01/2027 17:27 UTC עד 04/01/2027 03:00 UTC",
+   "raw": "A0015/27 NOTAMN\nQ) LLLL/QFALT/IV/NBO/A /000/999/3249N03503E005\nA) LLHA B) 2701021727 C) 2701040300\nE) AD CLSD TO ALL FLT EXC PPR FM NOTAM OFFICE OR AD ADMIN.)",
+   "first_seen": "2027-01-02T20:48:55Z"
+  },
+  {
+   "id": "A0014/27",
+   "loc": "LLBG",
+   "name": "נתב\"ג (LLBG)",
+   "cat": "ad",
+   "heb": "הגעה אישור מוקדם טיסות זמין VIA NICOSIA FIR בלבד. STAR AMMIT ו- SALAM לא זמין.\nבתוקף: מ-02/01/2027 17:27 UTC עד 04/01/2027 03:00 UTC",
+   "raw": "A0014/27 NOTAMN\nQ) LLLL/QPALT/I /NBO/A /000/999/3201N03453E005\nA) LLBG B) 2701021727 C) 2701040300\nE) ARR PPR FLT AVBL VIA NICOSIA FIR ONLY.\nSTAR AMMIT AND SALAM NOT AVBL.)",
+   "first_seen": "2027-01-02T20:48:55Z"
+  },
+  {
+   "id": "A0013/27",
+   "loc": "LLBG",
+   "name": "נתב\"ג (LLBG)",
+   "cat": "ad",
+   "heb": "יציאה אישור מוקדם טיסות WB זמין VIA SID SUVAS, NB VIA SID DAFNA בלבד. SID MERVA, SALAM, TOMAL לא זמין.\nבתוקף: מ-02/01/2027 17:26 UTC עד 04/01/2027 03:00 UTC",
+   "raw": "A0013/27 NOTAMN\nQ) LLLL/QPDLT/I /NBO/A /000/999/3201N03453E005\nA) LLBG B) 2701021726 C) 2701040300\nE) DEP PPR FLT WB AVBL VIA SID SUVAS, NB VIA SID DAFNA ONLY.\nSID MERVA, SALAM, TOMAL NOT AVBL.)",
+   "first_seen": "2027-01-02T20:48:55Z"
+  },
+  {
+   "id": "A0012/27",
+   "loc": "LLBG",
+   "name": "נתב\"ג (LLBG)",
+   "cat": "ad",
+   "heb": "שדה תעופה סגור לכל הטיסות, למעט אישור מוקדם טיסות מ-שדה תעופה פעילות CENTER.\nבתוקף: מ-02/01/2027 17:26 UTC עד 04/01/2027 03:00 UTC",
+   "raw": "A0012/27 NOTAMN\nQ) LLLL/QFALC/IV/NBO/A /000/999/3201N03453E005\nA) LLBG B) 2701021726 C) 2701040300\nE) AD CLSD TO ALL FLT, EXC PPR FLT FM AD OPS CENTER.)",
+   "first_seen": "2027-01-02T20:48:55Z"
+  },
+  {
+   "id": "A0011/27",
+   "loc": "LLLL",
+   "name": "TEL-AVIV FIR סגור ל-ALL תנועה למעט FLW",
+   "cat": "other",
+   "heb": "TEL-AVIV FIR סגור ל-ALL תנועה למעט FLW: CIV הגעה/DEP טיסות ל-/FM LLLL FIR עם אישור מוקדם טיסות מ-NOTAM OFFICE / שדה תעופה ADMIN. טיסות צבאיות עם אישור מוקדם מ-IAF.\n⚠ תרגום אוטומטי חלקי — יש לקרוא גם את הנוטמ המקורי.\nבתוקף: מ-02/01/2027 17:25 UTC עד 04/01/2027 03:00 UTC",
+   "raw": "A0011/27 NOTAMN\nQ) LLLL/QAFLP/IV/NBO/E /000/999/3124N03520E121\nA) LLLL B) 2701021725 C) 2701040300\nE) TEL-AVIV FIR CLSD TO ALL TFC EXC FLW:\nCIV ARR/DEP FLT TO/FM LLLL FIR WITH PPR FLT FM NOTAM OFFICE / AD\nADMIN. MIL FLT WITH PPR FM IAF.)",
+   "first_seen": "2027-01-02T20:48:55Z"
+  },
   {
    "id": "C0007/27",
    "loc": "LLIB",
@@ -19,78 +91,6 @@
    "cat": "ad",
    "heb": "SELF SER REFUEL ל-כלי טיס לא זמין. COOR עם PAZ-AVIATION ל-REFUELING ע\"י VEHICLE בלבד.\nבתוקף: מ-02/01/2027 04:02 UTC עד 01/04/2027 23:59 UTC",
    "raw": "A0010/27 NOTAMN\nQ) LLLL/QFUAU/IV/NBO/A /000/999/3249N03503E005\nA) LLHA B) 2701020402 C) 2704012359\nE) SELF SER REFUEL FOR ACFT NOT AVBL.\nCOOR WITH PAZ-AVIATION FOR REFUELING BY VEHICLE ONLY.)",
-   "first_seen": "2027-01-02T09:42:03Z"
-  },
-  {
-   "id": "C0006/27",
-   "loc": "LLHZ",
-   "name": "הרצליה (LLHZ)",
-   "cat": "ad",
-   "heb": "שדה תעופה סגור לכל הטיסות, למעט אישור מוקדם טיסות מ-NOTAM OFFICE.\nבתוקף: מ-02/01/2027 00:17 UTC עד 02/01/2027 23:59 UTC",
-   "raw": "C0006/27 NOTAMN\nQ) LLLL/QFALT/IV/NBO/A /000/999/3211N03450E005\nA) LLHZ B) 2701020017 C) 2701022359\nE) AD CLSD TO ALL FLT, EXC PPR FLT FM NOTAM OFFICE.)",
-   "first_seen": "2027-01-02T09:42:03Z"
-  },
-  {
-   "id": "A0007/27",
-   "loc": "LLLL",
-   "name": "ATS נתיב J10 סגור בין NALSO-TOMAL למעט טיסות צבא…",
-   "cat": "other",
-   "heb": "ATS נתיב J10 סגור בין NALSO-TOMAL למעט טיסות צבאיות.\nבתוקף: מ-01/01/2027 23:45 UTC עד 02/01/2027 23:59 UTC",
-   "raw": "A0007/27 NOTAMN\nQ) LLLL/QANLC/I /NBO/E /040/370/3038N03511E070\nA) LLLL B) 2701012345 C) 2701022359\nE) ATS RTE J10 CLSD BTN NALSO-TOMAL EXC MIL FLT.)",
-   "first_seen": "2027-01-02T09:42:03Z"
-  },
-  {
-   "id": "A0006/27",
-   "loc": "LLER",
-   "name": "שדה תעופה סגור לכל הטיסות",
-   "cat": "ad",
-   "heb": "שדה תעופה סגור לכל הטיסות, למעט MEDEVAC טיסות או אישור מוקדם טיסות מ-שדה תעופה פעילות CENTER.\nבתוקף: מ-01/01/2027 23:43 UTC עד 02/01/2027 23:59 UTC",
-   "raw": "A0006/27 NOTAMN\nQ) LLLL/QFALT/IV/NBO/A /000/999/2944N03501E005\nA) LLER B) 2701012343 C) 2701022359\nE) AD CLSD TO ALL FLT, EXC MEDEVAC FLT OR PPR FLT FM AD OPS CENTER.)",
-   "first_seen": "2027-01-02T09:42:03Z"
-  },
-  {
-   "id": "A0005/27",
-   "loc": "LLHA",
-   "name": "חיפה (LLHA)",
-   "cat": "ad",
-   "heb": "שדה תעופה סגור לכל הטיסות למעט אישור מוקדם מ-NOTAM OFFICE או שדה תעופה ADMIN.\nבתוקף: מ-01/01/2027 23:42 UTC עד 02/01/2027 23:59 UTC",
-   "raw": "A0005/27 NOTAMN\nQ) LLLL/QFALT/IV/NBO/A /000/999/3249N03503E005\nA) LLHA B) 2701012342 C) 2701022359\nE) AD CLSD TO ALL FLT EXC PPR FM NOTAM OFFICE OR AD ADMIN.)",
-   "first_seen": "2027-01-02T09:42:03Z"
-  },
-  {
-   "id": "A0004/27",
-   "loc": "LLBG",
-   "name": "נתב\"ג (LLBG)",
-   "cat": "ad",
-   "heb": "הגעה אישור מוקדם טיסות זמין VIA NICOSIA FIR בלבד. STAR AMMIT ו- SALAM לא זמין.\nבתוקף: מ-01/01/2027 23:40 UTC עד 02/01/2027 23:59 UTC",
-   "raw": "A0004/27 NOTAMN\nQ) LLLL/QPALT/I /NBO/A /000/999/3201N03453E005\nA) LLBG B) 2701012340 C) 2701022359\nE) ARR PPR FLT AVBL VIA NICOSIA FIR ONLY.\nSTAR AMMIT AND SALAM NOT AVBL.)",
-   "first_seen": "2027-01-02T09:42:03Z"
-  },
-  {
-   "id": "A0003/27",
-   "loc": "LLBG",
-   "name": "נתב\"ג (LLBG)",
-   "cat": "ad",
-   "heb": "יציאה אישור מוקדם טיסות WB זמין VIA SID SUVAS, NB VIA SID DAFNA בלבד. SID MERVA, SALAM, TOMAL לא זמין.\nבתוקף: מ-01/01/2027 23:37 UTC עד 02/01/2027 23:59 UTC",
-   "raw": "A0003/27 NOTAMN\nQ) LLLL/QPDLT/I /NBO/A /000/999/3201N03453E005\nA) LLBG B) 2701012337 C) 2701022359\nE) DEP PPR FLT WB AVBL VIA SID SUVAS, NB VIA SID DAFNA ONLY.\nSID MERVA, SALAM, TOMAL NOT AVBL.)",
-   "first_seen": "2027-01-02T09:42:03Z"
-  },
-  {
-   "id": "A0002/27",
-   "loc": "LLBG",
-   "name": "נתב\"ג (LLBG)",
-   "cat": "ad",
-   "heb": "שדה תעופה סגור לכל הטיסות, למעט אישור מוקדם טיסות מ-שדה תעופה פעילות CENTER.\nבתוקף: מ-01/01/2027 23:23 UTC עד 02/01/2027 23:59 UTC",
-   "raw": "A0002/27 NOTAMN\nQ) LLLL/QFALC/IV/NBO/A /000/999/3201N03453E005\nA) LLBG B) 2701012323 C) 2701022359\nE) AD CLSD TO ALL FLT, EXC PPR FLT FM AD OPS CENTER.)",
-   "first_seen": "2027-01-02T09:42:03Z"
-  },
-  {
-   "id": "A0001/27",
-   "loc": "LLLL",
-   "name": "TEL-AVIV FIR סגור ל-ALL תנועה למעט FLW",
-   "cat": "other",
-   "heb": "TEL-AVIV FIR סגור ל-ALL תנועה למעט FLW: CIV הגעה/DEP טיסות ל-/FM LLLL FIR עם אישור מוקדם טיסות מ-NOTAM OFFICE / שדה תעופה ADMIN. טיסות צבאיות עם אישור מוקדם מ-IAF.\n⚠ תרגום אוטומטי חלקי — יש לקרוא גם את הנוטמ המקורי.\nבתוקף: מ-01/01/2027 23:21 UTC עד 02/01/2027 23:59 UTC",
-   "raw": "A0001/27 NOTAMN\nQ) LLLL/QAFLP/IV/NBO/E /000/999/3124N03520E121\nA) LLLL B) 2701012321 C) 2701022359\nE) TEL-AVIV FIR CLSD TO ALL TFC EXC FLW:\nCIV ARR/DEP FLT TO/FM LLLL FIR WITH PPR FLT FM NOTAM OFFICE / AD\nADMIN. MIL FLT WITH PPR FM IAF.)",
    "first_seen": "2027-01-02T09:42:03Z"
   },
   {
@@ -914,6 +914,62 @@
   }
  ],
  "removed": [
+  {
+   "id": "C0006/27",
+   "name": "הרצליה (LLHZ)",
+   "cat": "ad",
+   "heb": "שדה תעופה סגור לכל הטיסות, למעט אישור מוקדם טיסות מ-NOTAM OFFICE.\nבתוקף: מ-02/01/2027 00:17 UTC עד 02/01/2027 23:59 UTC",
+   "removed_at": "2027-01-02T20:48:55Z"
+  },
+  {
+   "id": "A0007/27",
+   "name": "ATS נתיב J10 סגור בין NALSO-TOMAL למעט טיסות צבא…",
+   "cat": "other",
+   "heb": "ATS נתיב J10 סגור בין NALSO-TOMAL למעט טיסות צבאיות.\nבתוקף: מ-01/01/2027 23:45 UTC עד 02/01/2027 23:59 UTC",
+   "removed_at": "2027-01-02T20:48:55Z"
+  },
+  {
+   "id": "A0006/27",
+   "name": "שדה תעופה סגור לכל הטיסות",
+   "cat": "ad",
+   "heb": "שדה תעופה סגור לכל הטיסות, למעט MEDEVAC טיסות או אישור מוקדם טיסות מ-שדה תעופה פעילות CENTER.\nבתוקף: מ-01/01/2027 23:43 UTC עד 02/01/2027 23:59 UTC",
+   "removed_at": "2027-01-02T20:48:55Z"
+  },
+  {
+   "id": "A0005/27",
+   "name": "חיפה (LLHA)",
+   "cat": "ad",
+   "heb": "שדה תעופה סגור לכל הטיסות למעט אישור מוקדם מ-NOTAM OFFICE או שדה תעופה ADMIN.\nבתוקף: מ-01/01/2027 23:42 UTC עד 02/01/2027 23:59 UTC",
+   "removed_at": "2027-01-02T20:48:55Z"
+  },
+  {
+   "id": "A0004/27",
+   "name": "נתב\"ג (LLBG)",
+   "cat": "ad",
+   "heb": "הגעה אישור מוקדם טיסות זמין VIA NICOSIA FIR בלבד. STAR AMMIT ו- SALAM לא זמין.\nבתוקף: מ-01/01/2027 23:40 UTC עד 02/01/2027 23:59 UTC",
+   "removed_at": "2027-01-02T20:48:55Z"
+  },
+  {
+   "id": "A0003/27",
+   "name": "נתב\"ג (LLBG)",
+   "cat": "ad",
+   "heb": "יציאה אישור מוקדם טיסות WB זמין VIA SID SUVAS, NB VIA SID DAFNA בלבד. SID MERVA, SALAM, TOMAL לא זמין.\nבתוקף: מ-01/01/2027 23:37 UTC עד 02/01/2027 23:59 UTC",
+   "removed_at": "2027-01-02T20:48:55Z"
+  },
+  {
+   "id": "A0002/27",
+   "name": "נתב\"ג (LLBG)",
+   "cat": "ad",
+   "heb": "שדה תעופה סגור לכל הטיסות, למעט אישור מוקדם טיסות מ-שדה תעופה פעילות CENTER.\nבתוקף: מ-01/01/2027 23:23 UTC עד 02/01/2027 23:59 UTC",
+   "removed_at": "2027-01-02T20:48:55Z"
+  },
+  {
+   "id": "A0001/27",
+   "name": "TEL-AVIV FIR סגור ל-ALL תנועה למעט FLW",
+   "cat": "other",
+   "heb": "TEL-AVIV FIR סגור ל-ALL תנועה למעט FLW: CIV הגעה/DEP טיסות ל-/FM LLLL FIR עם אישור מוקדם טיסות מ-NOTAM OFFICE / שדה תעופה ADMIN. טיסות צבאיות עם אישור מוקדם מ-IAF.\n⚠ תרגום אוטומטי חלקי — יש לקרוא גם את הנוטמ המקורי.\nבתוקף: מ-01/01/2027 23:21 UTC עד 02/01/2027 23:59 UTC",
+   "removed_at": "2027-01-02T20:48:55Z"
+  },
   {
    "id": "C2814/26",
    "name": "ראש פינה (LLIB)",
